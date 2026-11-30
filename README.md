@@ -29,6 +29,13 @@
     - Custom servers are scored based on their components
     - Not final, but the base classes and functionality is there
 
+### Week 9
+  - Created 3 levels and started on the 4th one
+  - Split the throwing area into it's own space
+    - 1 level = 1 prefab that can be swapped out instantly
+  - Work on the level change and level progression logic (not final so not in repo)
+  - Video can be found in `Video/w9_prog.mp4` or [here](https://pixeldrain.com/u/Y4BQESfZ)
+
 ## Members
   - Cosulean Dima
   - Dobos Eugeniu
