@@ -54,12 +54,7 @@ namespace VRThrow.Gameplay
                 }
             }
 
-            foreach (GameObject level in levels)
-            {
-                level.SetActive(level == activeLevel);
-            }
-
-            CurrentLevel = activeLevel;
+            SetActiveLevel(activeLevel);
         }
 
         public void ChangeLevel(string levelName)
@@ -73,12 +68,7 @@ namespace VRThrow.Gameplay
                 return;
             }
 
-            foreach (GameObject level in levels)
-            {
-                level.SetActive(level == selectedLevel);
-            }
-
-            CurrentLevel = selectedLevel;
+            SetActiveLevel(selectedLevel);
         }
 
         public void ChangeToRandomLevel()
@@ -90,22 +80,33 @@ namespace VRThrow.Gameplay
             }
 
             GameObject selectedLevel = levels[UnityEngine.Random.Range(0, levels.Count)];
-            foreach (GameObject level in levels)
-            {
-                level.SetActive(level == selectedLevel);
-            }
-
-            CurrentLevel = selectedLevel;
+            SetActiveLevel(selectedLevel);
         }
 
         public void ClearLevel()
         {
+            SetActiveLevel(null);
+        }
+
+        private void SetActiveLevel(GameObject selectedLevel)
+        {
             foreach (GameObject level in levels)
             {
-                level.SetActive(false);
+                bool isSelected = level == selectedLevel;
+                level.SetActive(isSelected);
+
+                if (!isSelected)
+                {
+                    continue;
+                }
+
+                for (int i = 0; i < level.transform.childCount; i++)
+                {
+                    level.transform.GetChild(i).gameObject.SetActive(true);
+                }
             }
 
-            CurrentLevel = null;
+            CurrentLevel = selectedLevel;
         }
 
         private Transform FindEnvironmentRoot()
