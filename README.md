@@ -36,6 +36,14 @@
   - Work on the level change and level progression logic (not final so not in repo)
   - Video can be found in `Video/w9_prog.mp4` or [here](https://pixeldrain.com/u/Y4BQESfZ)
 
+### Week 10
+  - Added a level change menu and level change logic.
+  - Levels reset on load.
+  - Added some textures to the obstacles/environment.
+  - Added some new models.
+    - Sources are in `Docs/linkuri catre resurse externe.txt`
+  - Added a new level.
+
 ## Members
   - Cosulean Dima
   - Dobos Eugeniu

@@ -21325,7 +21325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.ScrollRect
   m_Content: {fileID: 2028696215}
-  m_Horizontal: 1
+  m_Horizontal: 0
   m_Vertical: 1
   m_MovementType: 1
   m_Elasticity: 0.1
@@ -22014,7 +22014,7 @@ MeshCollider:
   serializedVersion: 5
   m_Convex: 0
   m_CookingOptions: 30
-  m_Mesh: {fileID: 880603539}
+  m_Mesh: {fileID: 1042434843}
 --- !u!33 &1447623646
 MeshFilter:
   m_ObjectHideFlags: 10
@@ -30851,7 +30851,7 @@ Transform:
   m_GameObject: {fileID: 1989543253}
   serializedVersion: 2
   m_LocalRotation: {x: 0.70710677, y: 0, z: 0, w: 0.70710677}
-  m_LocalPosition: {x: -1.986, y: 0.271, z: -1.598}
+  m_LocalPosition: {x: -1.807, y: 0.271, z: -1.598}
   m_LocalScale: {x: 0.04, y: 0.04, z: 0.04}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -35315,7 +35315,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 1}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0.00002956378, y: 0}
+  m_AnchoredPosition: {x: 0.00052028894, y: 0}
   m_SizeDelta: {x: -78, y: 0}
   m_Pivot: {x: 0, y: 1}
 --- !u!114 &2028696216
