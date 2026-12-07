@@ -1,0 +1,4 @@
+Textures:
+ - metal case: https://www.poliigon.com/texture/matte-metal-texture-black/7037
+ - concrete floor: https://www.poliigon.com/texture/mottled-matte-panel-concrete-ground-texture/7656
+ 
