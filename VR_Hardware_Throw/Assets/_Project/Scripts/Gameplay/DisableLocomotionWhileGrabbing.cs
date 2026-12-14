@@ -10,6 +10,13 @@ namespace VRThrow.Gameplay
     public class DisableLocomotionWhileGrabbing : MonoBehaviour
     {
         [SerializeField] private XRInteractionManager interactionManager;
+
+        [Header("Disable While Grabbing")]
+        [SerializeField] private bool disableMove = true;
+        [SerializeField] private bool disableContinuousTurn = true;
+        [SerializeField] private bool disableSnapTurn = true;
+
+        [Header("Locomotion Providers")]
         [SerializeField] private ContinuousMoveProvider moveProvider;
         [SerializeField] private ContinuousTurnProvider turnProvider;
         [SerializeField] private SnapTurnProvider snapTurnProvider;
@@ -25,12 +32,21 @@ namespace VRThrow.Gameplay
 
         private void OnEnable()
         {
-            if (interactionManager == null || moveProvider == null || turnProvider == null)
+            if (interactionManager == null)
             {
                 Debug.LogError(
-                    $"{nameof(DisableLocomotionWhileGrabbing)} requires an Interaction Manager, Continuous Move Provider, and Continuous Turn Provider.",
+                    $"{nameof(DisableLocomotionWhileGrabbing)} requires an Interaction Manager.",
                     this);
                 return;
+            }
+
+            if ((disableMove && moveProvider == null) ||
+                (disableContinuousTurn && turnProvider == null) ||
+                (disableSnapTurn && snapTurnProvider == null))
+            {
+                Debug.LogError(
+                    $"{nameof(DisableLocomotionWhileGrabbing)} has a locomotion option enabled but its provider is not assigned.",
+                    this);
             }
 
             interactionManager.interactableRegistered += OnInteractableRegistered;
@@ -134,17 +150,25 @@ namespace VRThrow.Gameplay
 
             if (grabbedInteractables.Count == 0)
             {
-                moveWasEnabled = moveProvider.enabled;
-                turnWasEnabled = turnProvider.enabled;
+                moveWasEnabled = moveProvider != null && moveProvider.enabled;
+                turnWasEnabled = turnProvider != null && turnProvider.enabled;
                 snapTurnWasEnabled = snapTurnProvider != null && snapTurnProvider.enabled;
                 savedProviderStates = true;
             }
 
             grabbedInteractables.Add(interactable);
-            moveProvider.enabled = false;
-            turnProvider.enabled = false;
 
-            if (snapTurnProvider != null)
+            if (disableMove && moveProvider != null)
+            {
+                moveProvider.enabled = false;
+            }
+
+            if (disableContinuousTurn && turnProvider != null)
+            {
+                turnProvider.enabled = false;
+            }
+
+            if (disableSnapTurn && snapTurnProvider != null)
             {
                 snapTurnProvider.enabled = false;
             }
@@ -157,17 +181,17 @@ namespace VRThrow.Gameplay
                 return;
             }
 
-            if (moveProvider != null)
+            if (disableMove && moveProvider != null)
             {
                 moveProvider.enabled = moveWasEnabled;
             }
 
-            if (turnProvider != null)
+            if (disableContinuousTurn && turnProvider != null)
             {
                 turnProvider.enabled = turnWasEnabled;
             }
 
-            if (snapTurnProvider != null)
+            if (disableSnapTurn && snapTurnProvider != null)
             {
                 snapTurnProvider.enabled = snapTurnWasEnabled;
             }

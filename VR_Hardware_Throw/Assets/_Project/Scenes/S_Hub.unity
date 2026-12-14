@@ -41379,6 +41379,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.DisableLocomotionWhileGrabbing
   interactionManager: {fileID: 1043218768}
+  disableMove: 0
+  disableContinuousTurn: 1
+  disableSnapTurn: 1
   moveProvider: {fileID: 956025608}
   turnProvider: {fileID: 542782379}
   snapTurnProvider: {fileID: 0}
