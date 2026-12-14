@@ -2966,6 +2966,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 221857214}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 221857217}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 221857216}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &221857212 stripped
 Transform:
@@ -3019,6 +3025,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &221857216
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221857213}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &221857217
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 221857213}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &230109758
 GameObject:
   m_ObjectHideFlags: 0
@@ -4538,6 +4585,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 314513694}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 314513697}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 314513696}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &314513692 stripped
 Transform:
@@ -4591,6 +4644,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &314513696
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314513693}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &314513697
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 314513693}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &322466657
 GameObject:
   m_ObjectHideFlags: 0
@@ -4782,6 +4876,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 329884371}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 329884374}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 329884373}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &329884369 stripped
 Transform:
@@ -4835,6 +4935,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &329884373
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329884370}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &329884374
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 329884370}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!43 &333874401
 Mesh:
   m_ObjectHideFlags: 0
@@ -5079,7 +5220,7 @@ PrefabInstance:
       objectReference: {fileID: 2100000, guid: 83889297e07542f569d455fd47f5f24e, type: 2}
     - target: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       propertyPath: m_Name
-      value: star 2 (1)
+      value: Star on Beton
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -5097,6 +5238,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 349073489}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 349073491}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &349073485 stripped
 Transform:
@@ -5193,6 +5337,20 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &349073491
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 349073486}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
 --- !u!1 &362364780
 GameObject:
   m_ObjectHideFlags: 0
@@ -5801,6 +5959,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 371926720}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 371926723}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 371926722}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &371926718 stripped
 Transform:
@@ -5854,6 +6018,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &371926722
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371926719}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &371926723
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 371926719}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &393083918
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5936,6 +6141,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 393083921}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 393083924}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 393083923}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &393083919 stripped
 Transform:
@@ -5989,6 +6200,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &393083923
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393083920}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &393083924
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 393083920}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &393409819
 GameObject:
   m_ObjectHideFlags: 0
@@ -7030,6 +7282,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 444245418}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 444245421}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 444245420}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &444245416 stripped
 Transform:
@@ -7083,6 +7341,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &444245420
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 444245417}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &444245421
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 444245417}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &444313078
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -10574,7 +10873,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5355637613790781545, guid: c06a75fa203af035585e5b399e2ec172, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6695240601325178275, guid: c06a75fa203af035585e5b399e2ec172, type: 3}
       propertyPath: m_LocalPosition.z
@@ -12760,6 +13059,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 762893006}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 762893009}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 762893008}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &762893004 stripped
 Transform:
@@ -12813,6 +13118,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &762893008
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 762893005}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &762893009
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 762893005}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &763322329
 GameObject:
   m_ObjectHideFlags: 0
@@ -14662,6 +15008,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 875273898}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 875273901}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 875273900}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &875273896 stripped
 Transform:
@@ -14715,6 +15067,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &875273900
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 875273897}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &875273901
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 875273897}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!43 &880603539
 Mesh:
   m_ObjectHideFlags: 0
@@ -30320,6 +30713,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1018837300}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1018837302}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &1018837296 stripped
 Transform:
@@ -30416,6 +30812,20 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1018837302
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1018837297}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
 --- !u!43 &1020208705
 Mesh:
   m_ObjectHideFlags: 0
@@ -40529,7 +40939,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5355637613790781545, guid: c06a75fa203af035585e5b399e2ec172, type: 3}
       propertyPath: m_IsActive
-      value: 0
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 6695240601325178275, guid: c06a75fa203af035585e5b399e2ec172, type: 3}
       propertyPath: m_LocalPosition.z
@@ -43554,6 +43964,12 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1783240147}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1783240150}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1783240149}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &1783240145 stripped
 Transform:
@@ -43607,6 +44023,47 @@ MeshCollider:
   m_Convex: 1
   m_CookingOptions: 30
   m_Mesh: {fileID: -2432090755550338912, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+--- !u!114 &1783240149
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1783240146}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
+--- !u!54 &1783240150
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1783240146}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 1
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1 &1796843003
 GameObject:
   m_ObjectHideFlags: 0
@@ -43774,6 +44231,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1814601871}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1814601873}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &1814601867 stripped
 Transform:
@@ -43870,6 +44330,20 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1814601873
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1814601868}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
 --- !u!1 &1824101638
 GameObject:
   m_ObjectHideFlags: 0
@@ -45658,6 +46132,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1863549571}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1863549573}
   m_SourcePrefab: {fileID: 100100000, guid: 5b23a3de908090e5ca5e38328ecfd1de, type: 3}
 --- !u!4 &1863549567 stripped
 Transform:
@@ -45754,6 +46231,20 @@ Rigidbody:
   m_Interpolate: 1
   m_Constraints: 0
   m_CollisionDetection: 0
+--- !u!114 &1863549573
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1863549568}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52df30615f552105885f24d4e4e2f405, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::VRThrow.Gameplay.Obstacles.RotatingObstacle
+  localAxis: {x: 0, y: 1, z: 0}
+  degreesPerSecond: 45
 --- !u!4 &1882370927 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 6076514591077009881, guid: c06a75fa203af035585e5b399e2ec172, type: 3}
